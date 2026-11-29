@@ -73104,5 +73104,2884 @@
     "reason": "Receiving fresh and complete orders reliably supports habit formation and buyer confidence.",
     "provider": "gemini",
     "classified_at": "2026-11-15T14:16:10.968Z"
+  },
+  "e2548079-c81e-4fb9-bcc9-aef788215308": {
+    "review_id": "e2548079-c81e-4fb9-bcc9-aef788215308",
+    "relevant": false,
+    "themes": [],
+    "segment": "General user",
+    "categories": [],
+    "barrier": "Poor customer service",
+    "sentiment": "negative",
+    "reason": "Focuses on general customer service and delivery errors without category context.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.573Z"
+  },
+  "887fbd3a-7d5a-44ef-ae08-7e3e12ecb0f4": {
+    "review_id": "887fbd3a-7d5a-44ef-ae08-7e3e12ecb0f4",
+    "relevant": false,
+    "themes": [],
+    "segment": "Grocery shopper",
+    "categories": [
+      "Grocery"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Generic feedback about app delivery without specific insights into product exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.574Z"
+  },
+  "3284ae1f-4e47-438b-939b-b9f43124d146": {
+    "review_id": "3284ae1f-4e47-438b-939b-b9f43124d146",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Fresh produce buyer",
+    "categories": [
+      "Fresh Produce",
+      "Fruits & Vegetables"
+    ],
+    "barrier": "Poor product quality",
+    "sentiment": "negative",
+    "reason": "Receiving stale and sub-standard fruits reduces confidence and repeat orders in fresh produce.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.574Z"
+  },
+  "214f1796-a430-46e2-8da6-e218f8f263c6": {
+    "review_id": "214f1796-a430-46e2-8da6-e218f8f263c6",
+    "relevant": false,
+    "themes": [],
+    "segment": "Grocery shopper",
+    "categories": [
+      "Grocery"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Short generic positive comment with no detailed insights on category adoption.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.574Z"
+  },
+  "e66ad17b-768e-454b-80d3-8c0441e7f5d4": {
+    "review_id": "e66ad17b-768e-454b-80d3-8c0441e7f5d4",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Convenience shopper",
+    "categories": [
+      "Grocery"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "High product availability and early morning fulfillment support reliable habit formation.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.574Z"
+  },
+  "244d0309-8c88-4079-aafc-ff7933c41eba": {
+    "review_id": "244d0309-8c88-4079-aafc-ff7933c41eba",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Staples buyer",
+    "categories": [
+      "Grocery",
+      "Staples"
+    ],
+    "barrier": "Fake product delivery",
+    "sentiment": "negative",
+    "reason": "Receiving fake rice damages trust when ordering essential food staples.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.574Z"
+  },
+  "c02dd7fe-48fc-48e9-8b71-9924696b5f6b": {
+    "review_id": "c02dd7fe-48fc-48e9-8b71-9924696b5f6b",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Electronics buyer",
+    "categories": [
+      "Electronics"
+    ],
+    "barrier": "Fake product delivery",
+    "sentiment": "negative",
+    "reason": "Encountering fake wireless earphones destroys trust in trying non-grocery categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.574Z"
+  },
+  "118e84e1-3810-4f14-b452-b347f4605ab7": {
+    "review_id": "118e84e1-3810-4f14-b452-b347f4605ab7",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Availability or substitution"
+    ],
+    "segment": "Pharmacy shopper",
+    "categories": [
+      "Medicines"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Praises the launch of medicine delivery, driving exploration into pharmacy offerings.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.574Z"
+  },
+  "9c1727dd-ed3c-46db-aca1-67f0ac9d903c": {
+    "review_id": "9c1727dd-ed3c-46db-aca1-67f0ac9d903c",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price-sensitive shopper",
+    "categories": [],
+    "barrier": "High prices",
+    "sentiment": "neutral",
+    "reason": "Provides general feedback on higher pricing compared to competitors without specific category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.574Z"
+  },
+  "a0d5d66e-1b9c-4955-a1bc-40baaf633a6c": {
+    "review_id": "a0d5d66e-1b9c-4955-a1bc-40baaf633a6c",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Snacks buyer",
+    "categories": [
+      "Packaged Food",
+      "Snacks"
+    ],
+    "barrier": "Tampered or incomplete packaging",
+    "sentiment": "negative",
+    "reason": "Missing items inside cookie packages harms trial confidence in packaged food items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:28.574Z"
+  },
+  "d89a8f23-dce0-4a4e-bd40-075be4880ea1": {
+    "review_id": "d89a8f23-dce0-4a4e-bd40-075be4880ea1",
+    "relevant": false,
+    "themes": [],
+    "segment": "Generic payment/refund issue",
+    "categories": [],
+    "barrier": "Refund delay",
+    "sentiment": "negative",
+    "reason": "Focuses on order cancellation and delayed refunds without mention of product category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "3001ffaa-f264-4039-b80c-1cc7147b0f8f": {
+    "review_id": "3001ffaa-f264-4039-b80c-1cc7147b0f8f",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Cross-platform shopper",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": "High pricing",
+    "sentiment": "neutral",
+    "reason": "Discusses purchasing on Blinkit due to availability issues on another platform while citing high prices.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "4caae282-929b-48ad-b695-d30bdfd174a4": {
+    "review_id": "4caae282-929b-48ad-b695-d30bdfd174a4",
+    "relevant": false,
+    "themes": [],
+    "segment": "Customer service issue",
+    "categories": [],
+    "barrier": "Poor customer support",
+    "sentiment": "negative",
+    "reason": "Describes generic customer support issues regarding missing or wrong items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "1e8f04e8-149e-438b-8c40-a78fc426f154": {
+    "review_id": "1e8f04e8-149e-438b-8c40-a78fc426f154",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality conscious",
+    "categories": [
+      "General products"
+    ],
+    "barrier": "Expired products",
+    "sentiment": "negative",
+    "reason": "Receiving expired products destroys consumer trust in purchasing items on the platform.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "00312118-a4c1-4c96-9631-abc4845d1d4f": {
+    "review_id": "00312118-a4c1-4c96-9631-abc4845d1d4f",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality dissatisfied",
+    "categories": [
+      "Groceries",
+      "Staples"
+    ],
+    "barrier": "Poor product quality",
+    "sentiment": "negative",
+    "reason": "Complains about poor quality of basmati rice which reduces trial confidence and trust.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "7e17d1d6-2cd4-492f-b2b4-412f04a678dc": {
+    "review_id": "7e17d1d6-2cd4-492f-b2b4-412f04a678dc",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution",
+      "Category or product exploration"
+    ],
+    "segment": "Beauty shopper",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Highlights successful product discovery and availability of a specific lipstick shade.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "f9ec2e0d-bc30-439c-a84f-29cb74875cc7": {
+    "review_id": "f9ec2e0d-bc30-439c-a84f-29cb74875cc7",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price sensitive",
+    "categories": [],
+    "barrier": "High pricing",
+    "sentiment": "negative",
+    "reason": "States generic high prices without context on product exploration or specific categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "251141cd-8978-400a-8c94-5b9da1361a48": {
+    "review_id": "251141cd-8978-400a-8c94-5b9da1361a48",
+    "relevant": false,
+    "themes": [],
+    "segment": "Fulfillment issue",
+    "categories": [],
+    "barrier": "Damaged packaging",
+    "sentiment": "negative",
+    "reason": "Focuses on damaged packaging and poor packing quality rather than product discovery or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "f3dae6be-290f-4b0b-b7cd-da86e14d8cfb": {
+    "review_id": "f3dae6be-290f-4b0b-b7cd-da86e14d8cfb",
+    "relevant": false,
+    "themes": [],
+    "segment": "Tech issue",
+    "categories": [],
+    "barrier": "App crash",
+    "sentiment": "negative",
+    "reason": "Describes technical app crash during payment coupon usage and inability to cancel.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "54a4dc53-bac5-46fe-8e19-37abd95d6afd": {
+    "review_id": "54a4dc53-bac5-46fe-8e19-37abd95d6afd",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality conscious",
+    "categories": [
+      "General products"
+    ],
+    "barrier": "Expired products",
+    "sentiment": "negative",
+    "reason": "Mentions receiving expired products repeatedly, severely damaging trust and trial confidence.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:45:46.932Z"
+  },
+  "4665c645-8f76-4c91-b465-50ce5e440c63": {
+    "review_id": "4665c645-8f76-4c91-b465-50ce5e440c63",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Stock & Delivery",
+    "categories": [
+      "Food"
+    ],
+    "barrier": "Out of stock items",
+    "sentiment": "neutral",
+    "reason": "The review highlights stock availability issues for food items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "2c20d041-b5f0-4a72-ae04-1545306d7f4f": {
+    "review_id": "2c20d041-b5f0-4a72-ae04-1545306d7f4f",
+    "relevant": false,
+    "themes": [],
+    "segment": "Pricing & Fees",
+    "categories": [],
+    "barrier": "High delivery charges",
+    "sentiment": "positive",
+    "reason": "Focuses on general delivery charges and handling fees rather than product category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "825f8b32-4ead-4bbe-8727-c3c46f25ba20": {
+    "review_id": "825f8b32-4ead-4bbe-8727-c3c46f25ba20",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Inventory & Fulfillment",
+    "categories": [],
+    "barrier": "Inaccurate stock status",
+    "sentiment": "neutral",
+    "reason": "Addresses issues with inaccurate in-stock indicators leading to delayed cancellations.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "e3967ef3-5652-4b70-8aaa-777c9c3fcbd2": {
+    "review_id": "e3967ef3-5652-4b70-8aaa-777c9c3fcbd2",
+    "relevant": false,
+    "themes": [],
+    "segment": "Customer Support",
+    "categories": [],
+    "barrier": "Customer service app restrictions",
+    "sentiment": "negative",
+    "reason": "Discusses customer support chat features rather than product discovery or purchase decisions.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "e25a5a3c-47ef-4b94-a4e2-f7b63eee90f9": {
+    "review_id": "e25a5a3c-47ef-4b94-a4e2-f7b63eee90f9",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Category or product exploration"
+    ],
+    "segment": "General Assortment & Trust",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Expresses trust in product quality and broad category selection.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "ff61a564-ba2c-4fa7-83e6-495822064015": {
+    "review_id": "ff61a564-ba2c-4fa7-83e6-495822064015",
+    "relevant": false,
+    "themes": [],
+    "segment": "Payment Options",
+    "categories": [],
+    "barrier": "Lack of cash on delivery",
+    "sentiment": "negative",
+    "reason": "Pertains solely to payment options rather than product discovery or category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "fa7abde1-679b-4c0f-85e2-eb36f1b1339b": {
+    "review_id": "fa7abde1-679b-4c0f-85e2-eb36f1b1339b",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery Partner Conduct",
+    "categories": [
+      "Bakery"
+    ],
+    "barrier": "Delivery partner misconduct",
+    "sentiment": "negative",
+    "reason": "Focuses on delivery person conduct and logistical issues rather than category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "104c0e27-7c51-44a4-867e-e69eaa342868": {
+    "review_id": "104c0e27-7c51-44a4-867e-e69eaa342868",
+    "relevant": false,
+    "themes": [],
+    "segment": "Pricing",
+    "categories": [],
+    "barrier": "Rising prices",
+    "sentiment": "negative",
+    "reason": "Mentions general price increases without specific product or category context.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "680e4ce4-00c3-446a-b87e-0d8f78173c92": {
+    "review_id": "680e4ce4-00c3-446a-b87e-0d8f78173c92",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery Speed",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Focuses on delivery speed without providing insights into category discovery or product trust.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "6f118b53-88be-4ce0-9113-4b046673fd1a": {
+    "review_id": "6f118b53-88be-4ce0-9113-4b046673fd1a",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Availability or substitution"
+    ],
+    "segment": "Fulfillment Accuracy",
+    "categories": [],
+    "barrier": "Defective or incorrect items delivered",
+    "sentiment": "negative",
+    "reason": "Receiving defective or wrong items erodes trust in purchasing products from the platform.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:46:54.478Z"
+  },
+  "fc5f6ad3-2e25-4434-bb84-5d3972229d97": {
+    "review_id": "fc5f6ad3-2e25-4434-bb84-5d3972229d97",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration"
+    ],
+    "segment": "Price conscious",
+    "categories": [],
+    "barrier": "Inconsistent product pricing",
+    "sentiment": "positive",
+    "reason": "Discusses product pricing variations compared to offline market options during shopping.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "b91857d8-2844-451e-b75c-59ab96fb2311": {
+    "review_id": "b91857d8-2844-451e-b75c-59ab96fb2311",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Frequent shopper",
+    "categories": [],
+    "barrier": "Out of stock items",
+    "sentiment": "negative",
+    "reason": "Highlights frequent stock unavailability for specific items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "4979659f-62b7-48da-bb5f-e2b4b0a9d064": {
+    "review_id": "4979659f-62b7-48da-bb5f-e2b4b0a9d064",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price sensitive",
+    "categories": [],
+    "barrier": "High prices",
+    "sentiment": "neutral",
+    "reason": "Generic price complaint without specific category context or discovery details.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "af79f830-c8b6-4c36-825f-cbfe12e7f3a5": {
+    "review_id": "af79f830-c8b6-4c36-825f-cbfe12e7f3a5",
+    "relevant": false,
+    "themes": [],
+    "segment": "Satisfied user",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "General praise focusing on delivery speed, packaging quality, and delivery personnel behavior.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "cb12ea81-d486-46c8-ae83-773cda323e7b": {
+    "review_id": "cb12ea81-d486-46c8-ae83-773cda323e7b",
+    "relevant": false,
+    "themes": [],
+    "segment": "General customer",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "General appreciation for service coverage and availability in the user's area.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "c25243d2-9821-424c-baaf-ea08ae47ab2c": {
+    "review_id": "c25243d2-9821-424c-baaf-ea08ae47ab2c",
+    "relevant": false,
+    "themes": [],
+    "segment": "Customer service issue",
+    "categories": [],
+    "barrier": "Poor initial customer support",
+    "sentiment": "negative",
+    "reason": "Pertains to customer support refund resolution rather than product exploration or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "961ab203-4456-4f13-b7dd-c6f019fe96fb": {
+    "review_id": "961ab203-4456-4f13-b7dd-c6f019fe96fb",
+    "relevant": false,
+    "themes": [],
+    "segment": "Dissatisfied user",
+    "categories": [],
+    "barrier": "Lack of order support",
+    "sentiment": "negative",
+    "reason": "Focuses on customer support issues regarding order cancellation and refunds.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "e7f9daab-14b4-43b5-ad5a-b82e0f80df3a": {
+    "review_id": "e7f9daab-14b4-43b5-ad5a-b82e0f80df3a",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price sensitive",
+    "categories": [],
+    "barrier": "High prices",
+    "sentiment": "positive",
+    "reason": "Generic comment regarding product pricing without category or trial context.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "4d55d427-a219-4228-8aad-f2eea58b4901": {
+    "review_id": "4d55d427-a219-4228-8aad-f2eea58b4901",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality conscious",
+    "categories": [],
+    "barrier": "No refund on damaged goods",
+    "sentiment": "negative",
+    "reason": "Lack of refund coverage on damaged goods undermines trial confidence for purchasing certain items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "02a8cd1c-d5fe-4002-9e21-28432aa6fe90": {
+    "review_id": "02a8cd1c-d5fe-4002-9e21-28432aa6fe90",
+    "relevant": false,
+    "themes": [],
+    "segment": "Discount seeker",
+    "categories": [],
+    "barrier": "Lack of discounts",
+    "sentiment": "negative",
+    "reason": "Generic dissatisfaction regarding product pricing and lack of promotional discounts.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:10.402Z"
+  },
+  "3a9850e9-d5c1-4572-8346-597a65f5a867": {
+    "review_id": "3a9850e9-d5c1-4572-8346-597a65f5a867",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "Daily usage",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "The user indicates using the app regularly for daily needs.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "202fe8b4-dbc8-4080-a968-03c672027b9f": {
+    "review_id": "202fe8b4-dbc8-4080-a968-03c672027b9f",
+    "relevant": false,
+    "themes": [],
+    "segment": "Customer support",
+    "categories": [],
+    "barrier": "Lack of direct customer support",
+    "sentiment": "negative",
+    "reason": "Focuses purely on generic customer service access rather than product or category discovery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "a7b2b1d5-00e6-40ed-97f7-03d862d9dd7d": {
+    "review_id": "a7b2b1d5-00e6-40ed-97f7-03d862d9dd7d",
+    "relevant": false,
+    "themes": [],
+    "segment": "Customer support & offers",
+    "categories": [],
+    "barrier": "Unfulfilled cashback promise and unhelpful support",
+    "sentiment": "negative",
+    "reason": "Describes a generic customer support and cashback issue unrelated to category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "dc307f8b-e0c3-4aed-9887-d2f9cfd86bb4": {
+    "review_id": "dc307f8b-e0c3-4aed-9887-d2f9cfd86bb4",
+    "relevant": false,
+    "themes": [],
+    "segment": "Order management",
+    "categories": [],
+    "barrier": "Missing order cancellation option",
+    "sentiment": "neutral",
+    "reason": "Mentions a missing order cancellation feature without touching on product discovery or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "09b1f6fa-e5aa-48f7-b716-079063e80b20": {
+    "review_id": "09b1f6fa-e5aa-48f7-b716-079063e80b20",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution",
+      "Category or product exploration"
+    ],
+    "segment": "Hard-to-find items",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Highlights finding products on Blinkit that are unavailable in local physical markets.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "cff1cd2f-c535-4a7d-98a3-789ca5991cf3": {
+    "review_id": "cff1cd2f-c535-4a7d-98a3-789ca5991cf3",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase",
+      "Category or product exploration"
+    ],
+    "segment": "Category expansion request",
+    "categories": [
+      "Grocery",
+      "Daily Needs",
+      "Electronics"
+    ],
+    "barrier": "Missing mobile/electronics category",
+    "sentiment": "positive",
+    "reason": "Appreciates daily groceries while explicitly requesting expansion into mobile smartphones.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "6eb447bb-27ad-4490-9667-8bf54203703f": {
+    "review_id": "6eb447bb-27ad-4490-9667-8bf54203703f",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "Regular grocery buyer",
+    "categories": [
+      "Grocery"
+    ],
+    "barrier": "Cancellation fee policy",
+    "sentiment": "negative",
+    "reason": "A repeat monthly grocery buyer threatens to stop using the app due to unfair order cancellation fees.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "bb69d35a-8f45-4476-ab9d-dc04c345053f": {
+    "review_id": "bb69d35a-8f45-4476-ab9d-dc04c345053f",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Product quality & packaging",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Praises clean packaging and good product quality, which helps build trust for purchases.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "d5e8e99c-d91a-4207-acdb-10134c18033e": {
+    "review_id": "d5e8e99c-d91a-4207-acdb-10134c18033e",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Product quality",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Mentions reliable product quality, driving confidence in buying from the platform.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "8895d78d-311a-44d5-be31-160892d26f4c": {
+    "review_id": "8895d78d-311a-44d5-be31-160892d26f4c",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Stock availability",
+    "categories": [],
+    "barrier": "Slow restocking of out-of-stock items",
+    "sentiment": "positive",
+    "reason": "Appreciates broad product availability but requests faster restocking when items run out.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:47:49.965Z"
+  },
+  "f6b5e251-8d97-4617-844f-9fe8e651cc7d": {
+    "review_id": "f6b5e251-8d97-4617-844f-9fe8e651cc7d",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Small town shoppers",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": "Inaccurate stock information",
+    "sentiment": "negative",
+    "reason": "The review highlights stock inaccuracy where items shown as available in the app are actually out of stock.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "aa1f3455-435e-46d2-9898-6d6d0be4c55e": {
+    "review_id": "aa1f3455-435e-46d2-9898-6d6d0be4c55e",
+    "relevant": false,
+    "themes": [],
+    "segment": "General users",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Generic positive praise without specific insights into product category discovery or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "e91043de-013d-4fad-8611-a524c3a3e293": {
+    "review_id": "e91043de-013d-4fad-8611-a524c3a3e293",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Medicine buyers",
+    "categories": [
+      "Medicines",
+      "Healthcare"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Demonstrates successful trial and trust building in a specialized category like medicines via doctor consultation.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "ae0cd9ce-9719-4b02-9d56-dd07e6fa5350": {
+    "review_id": "ae0cd9ce-9719-4b02-9d56-dd07e6fa5350",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Staple buyers",
+    "categories": [
+      "Pulses & Staples"
+    ],
+    "barrier": "Poor product quality",
+    "sentiment": "negative",
+    "reason": "Poor quality of staples like Rajma damages user trust and willingness to repeat purchase.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "4bf46a8d-8711-419b-b8cd-e7b5eec4b8fc": {
+    "review_id": "4bf46a8d-8711-419b-b8cd-e7b5eec4b8fc",
+    "relevant": false,
+    "themes": [],
+    "segment": "Unserviceable location users",
+    "categories": [],
+    "barrier": "Location unserviceable",
+    "sentiment": "negative",
+    "reason": "Generic feedback about non-delivery at user location without product context.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "db85735a-4b75-4b7e-9267-a2060727e5bd": {
+    "review_id": "db85735a-4b75-4b7e-9267-a2060727e5bd",
+    "relevant": true,
+    "themes": [
+      "Discovery or navigation",
+      "Trial confidence",
+      "Category or product exploration"
+    ],
+    "segment": "Home decor buyers",
+    "categories": [
+      "Home & Decor",
+      "General Merchandise"
+    ],
+    "barrier": "Misleading product image and description",
+    "sentiment": "negative",
+    "reason": "Discrepancy between app product listing/images and actual delivered goods severely damages trial confidence.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "db93c85d-eeb0-4a30-b143-dca3c9a294c0": {
+    "review_id": "db93c85d-eeb0-4a30-b143-dca3c9a294c0",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price-sensitive users",
+    "categories": [],
+    "barrier": "High pricing",
+    "sentiment": "negative",
+    "reason": "Generic price complaint with no mention of specific product categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "867ba43f-a663-48ff-9d95-6d9a55950ec6": {
+    "review_id": "867ba43f-a663-48ff-9d95-6d9a55950ec6",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Packaged goods buyers",
+    "categories": [
+      "Packaged Foods",
+      "Groceries"
+    ],
+    "barrier": "Missing expiry details",
+    "sentiment": "negative",
+    "reason": "Receiving items without clear expiry details undermines customer trust in product safety.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "dd082462-31de-4ca9-9e77-8b070a9af058": {
+    "review_id": "dd082462-31de-4ca9-9e77-8b070a9af058",
+    "relevant": false,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Non-serviceable city users",
+    "categories": [],
+    "barrier": "Service unavailable in location",
+    "sentiment": "negative",
+    "reason": "Focuses on general service unavailability in a city despite seeing external ads, rather than product category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "734f8979-6605-4e6f-8c1a-42b987b15d9e": {
+    "review_id": "734f8979-6605-4e6f-8c1a-42b987b15d9e",
+    "relevant": false,
+    "themes": [],
+    "segment": "Train travelers",
+    "categories": [],
+    "barrier": "Delivery location constraint",
+    "sentiment": "negative",
+    "reason": "Specific logistics issue regarding delivery on trains, unrelated to product category discovery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:07.234Z"
+  },
+  "dd2ef082-9932-425d-9aa0-c019ea7c907b": {
+    "review_id": "dd2ef082-9932-425d-9aa0-c019ea7c907b",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "Price-sensitive repeat shopper",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "The user praises the platform's pricing and ease of purchasing, supporting repeat buying habits.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "fc13539a-ccdb-454c-a5c8-102a93bd11bf": {
+    "review_id": "fc13539a-ccdb-454c-a5c8-102a93bd11bf",
+    "relevant": false,
+    "themes": [],
+    "segment": "Fee-sensitive non-buyer",
+    "categories": [],
+    "barrier": "High handling charges",
+    "sentiment": "negative",
+    "reason": "The feedback focuses on generic handling charges rather than product category exploration, trial, or discovery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "e155815f-243e-4801-823e-6d6013eb4c87": {
+    "review_id": "e155815f-243e-4801-823e-6d6013eb4c87",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Disappointed buyer",
+    "categories": [],
+    "barrier": "Broken seals and missing items",
+    "sentiment": "negative",
+    "reason": "Receiving missing items with broken seals severely degrades customer trust when buying products.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "3587bf46-156a-41e9-871f-8c1ca70c1db7": {
+    "review_id": "3587bf46-156a-41e9-871f-8c1ca70c1db7",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase",
+      "Trial confidence"
+    ],
+    "segment": "Dissatisfied repeat user",
+    "categories": [],
+    "barrier": "Frequent missing items",
+    "sentiment": "negative",
+    "reason": "Repeated missing items in orders damage overall trust and undermine repeat purchasing reliance.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "9abe3e71-b6a5-415f-b983-c4c93068afac": {
+    "review_id": "9abe3e71-b6a5-415f-b983-c4c93068afac",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Dissatisfied buyer",
+    "categories": [],
+    "barrier": "Incomplete refunds and missing items",
+    "sentiment": "negative",
+    "reason": "Frequent missing items paired with partial refunds create trust barriers for ordering from the platform.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "d5b9e711-90a3-40a0-b57d-feaa9a2fe3a7": {
+    "review_id": "d5b9e711-90a3-40a0-b57d-feaa9a2fe3a7",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Satisfied customer",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "User confirms high product quality and service reliability, encouraging ongoing trust in ordering.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "bc6bce57-e928-4fd9-a4b0-9fa8c1957b35": {
+    "review_id": "bc6bce57-e928-4fd9-a4b0-9fa8c1957b35",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality-conscious customer",
+    "categories": [],
+    "barrier": "Expired products and obscure dates",
+    "sentiment": "negative",
+    "reason": "Receiving expired products with unclear dates erodes consumer trust in purchasing fresh or packaged goods.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "78194712-eeff-4492-8f2a-56c4fe270d8c": {
+    "review_id": "78194712-eeff-4492-8f2a-56c4fe270d8c",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Dissatisfied buyer",
+    "categories": [],
+    "barrier": "Low product quality and weight discrepancy",
+    "sentiment": "negative",
+    "reason": "Concerns regarding poor quality and inaccurate weights undermine user trust in trying or repurchasing products.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "5ed6a10c-3e96-4d88-a6a2-4ff060f03f55": {
+    "review_id": "5ed6a10c-3e96-4d88-a6a2-4ff060f03f55",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Fresh produce buyer",
+    "categories": [
+      "Fruits & Vegetables"
+    ],
+    "barrier": "Inconsistent fruit freshness",
+    "sentiment": "neutral",
+    "reason": "Inconsistent freshness in fruits poses a quality barrier for buying fresh produce categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "8443b6f1-490c-47dd-b8a7-2a7a9fa5235a": {
+    "review_id": "8443b6f1-490c-47dd-b8a7-2a7a9fa5235a",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Unfulfilled shopper",
+    "categories": [],
+    "barrier": "Unavailability of essential products",
+    "sentiment": "negative",
+    "reason": "Inavailability of essential products hinders users from fulfilling their planned purchases.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:48:47.319Z"
+  },
+  "b684e98d-e23e-40b8-9dad-5d167947dfa0": {
+    "review_id": "b684e98d-e23e-40b8-9dad-5d167947dfa0",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price-sensitive shopper",
+    "categories": [],
+    "barrier": "High prices",
+    "sentiment": "neutral",
+    "reason": "Mentions high pricing generally without reference to product discovery or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "d0296b43-c441-48ec-a8be-5ed8ff61d514": {
+    "review_id": "d0296b43-c441-48ec-a8be-5ed8ff61d514",
+    "relevant": false,
+    "themes": [],
+    "segment": "Dissatisfied shopper",
+    "categories": [
+      "Chocolates & Sweets"
+    ],
+    "barrier": "Refund failure",
+    "sentiment": "negative",
+    "reason": "Focuses on a non-delivery and refund issue rather than category discovery or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "1cdffbf4-041d-43df-9ffd-edd88aa1facf": {
+    "review_id": "1cdffbf4-041d-43df-9ffd-edd88aa1facf",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Convenience seeker",
+    "categories": [
+      "General Grocery"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Highlights broad product availability for quick delivery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "f4e7d32b-84f5-46be-8dfd-fcbb623949cd": {
+    "review_id": "f4e7d32b-84f5-46be-8dfd-fcbb623949cd",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality-focused buyer",
+    "categories": [
+      "Fresh Produce"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Praises product freshness, which builds trust in buying fresh categories online.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "a09f4365-8da3-4cb3-b275-0f512474ab8d": {
+    "review_id": "a09f4365-8da3-4cb3-b275-0f512474ab8d",
+    "relevant": false,
+    "themes": [],
+    "segment": "Loyal user",
+    "categories": [
+      "General Grocery"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Offers generic praise for the app without specific category or discovery insights.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "3d48be0a-d271-4666-b3a7-a2d35b8bd28c": {
+    "review_id": "3d48be0a-d271-4666-b3a7-a2d35b8bd28c",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Supermarket swapper",
+    "categories": [
+      "General Grocery"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Compares app assortment to a full supermarket experience for routine shopping.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "7e0851f2-f910-4c70-991a-d014baa95ccb": {
+    "review_id": "7e0851f2-f910-4c70-991a-d014baa95ccb",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Skeptical buyer",
+    "categories": [
+      "General Grocery"
+    ],
+    "barrier": "Product authenticity concerns",
+    "sentiment": "negative",
+    "reason": "Expresses severe lack of trust due to damaged packaging and fear of fake products.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "074c718b-aad2-4e86-b4d9-f001cad6dc28": {
+    "review_id": "074c718b-aad2-4e86-b4d9-f001cad6dc28",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "Daily essentials buyer",
+    "categories": [
+      "Daily Essentials"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Appreciates convenience for purchasing daily essential categories from home.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "3fc9b7eb-a70f-496e-a067-bce2dbf4b1f3": {
+    "review_id": "3fc9b7eb-a70f-496e-a067-bce2dbf4b1f3",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Convenience seeker",
+    "categories": [
+      "General Grocery"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Praises wide product availability delivered quickly to the doorstep.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "2e60d911-a3b6-4c07-9fb3-0807cd0e91a2": {
+    "review_id": "2e60d911-a3b6-4c07-9fb3-0807cd0e91a2",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price-sensitive shopper",
+    "categories": [
+      "General Grocery"
+    ],
+    "barrier": "High prices",
+    "sentiment": "negative",
+    "reason": "Complains about high prices without referencing specific product categories or discovery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:02.816Z"
+  },
+  "379cef7b-71db-4252-976d-92b80e66e8a5": {
+    "review_id": "379cef7b-71db-4252-976d-92b80e66e8a5",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price-sensitive buyer",
+    "categories": [
+      "General Groceries"
+    ],
+    "barrier": "High checkout fees",
+    "sentiment": "negative",
+    "reason": "Expresses general dissatisfaction with fee structures rather than category-specific discovery or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "e0198734-15c6-4940-85f7-e0df601df189": {
+    "review_id": "e0198734-15c6-4940-85f7-e0df601df189",
+    "relevant": false,
+    "themes": [],
+    "segment": "Dissatisfied shopper",
+    "categories": [],
+    "barrier": "Poor customer service resolution",
+    "sentiment": "negative",
+    "reason": "Generic complaint about wrong items and support without specific insights on category exploration or trust.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "dc920edc-059e-452a-b3b3-7a48a354bf0a": {
+    "review_id": "dc920edc-059e-452a-b3b3-7a48a354bf0a",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase",
+      "Availability or substitution"
+    ],
+    "segment": "Habitual buyer",
+    "categories": [
+      "General Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Consistent product availability drives repeat usage and habit formation for family daily needs.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "a053e40f-a57f-45ea-96db-ffa938dfeb37": {
+    "review_id": "a053e40f-a57f-45ea-96db-ffa938dfeb37",
+    "relevant": true,
+    "themes": [
+      "Discovery or navigation",
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Category explorer",
+    "categories": [
+      "Everyday Essentials",
+      "Print Services"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Easy app navigation facilitated exploration and successful trial of a non-grocery service category.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "a2a96685-f072-44fa-9972-c7bf6a9c84a6": {
+    "review_id": "a2a96685-f072-44fa-9972-c7bf6a9c84a6",
+    "relevant": false,
+    "themes": [],
+    "segment": "Cautious shopper",
+    "categories": [],
+    "barrier": "Post-delivery uncertainty",
+    "sentiment": "neutral",
+    "reason": "Reflects a temporary rating pending order receipt without providing discovery or trial feedback.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "8f99b6ae-1252-4ddb-bb69-4f4da219c9df": {
+    "review_id": "8f99b6ae-1252-4ddb-bb69-4f4da219c9df",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Electronics buyer",
+    "categories": [
+      "Electronics",
+      "Audio"
+    ],
+    "barrier": "Refusal to replace defective products",
+    "sentiment": "negative",
+    "reason": "Poor resolution for a defective speaker damages customer trust when trying non-core electronics categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "701033e3-0736-4aa9-960d-7d4d74e5a269": {
+    "review_id": "701033e3-0736-4aa9-960d-7d4d74e5a269",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Grocery buyer",
+    "categories": [
+      "Fresh Produce",
+      "Groceries"
+    ],
+    "barrier": "Delivery of expired products",
+    "sentiment": "negative",
+    "reason": "Receiving expired goods severely hurts trial confidence and willingness to buy fresh or perishable items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "5be08c72-53a1-4e1e-8e7d-58c050940678": {
+    "review_id": "5be08c72-53a1-4e1e-8e7d-58c050940678",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase",
+      "Trial confidence"
+    ],
+    "segment": "Fresh produce buyer",
+    "categories": [
+      "Fresh Vegetables",
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Consistently fresh vegetables instill quality confidence, encouraging repeat purchases in the fresh produce category.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "814288f2-832b-44be-8b3c-7bbfbcdd81cd": {
+    "review_id": "814288f2-832b-44be-8b3c-7bbfbcdd81cd",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Electronics buyer",
+    "categories": [
+      "Electronics",
+      "Audio"
+    ],
+    "barrier": "Wrong product delivered and non-refundable",
+    "sentiment": "negative",
+    "reason": "Fulfillment errors and lack of support deter users from exploring and purchasing high-value electronics.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "a10d258c-861b-4b53-a236-0ee54a512268": {
+    "review_id": "a10d258c-861b-4b53-a236-0ee54a512268",
+    "relevant": false,
+    "themes": [],
+    "segment": "Payment-focused shopper",
+    "categories": [],
+    "barrier": "Lack of cash on delivery",
+    "sentiment": "negative",
+    "reason": "Inquires about payment options without providing feedback relevant to category discovery or product trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:49:32.781Z"
+  },
+  "6bc0e273-377a-4320-bc9a-06c3fd9e0798": {
+    "review_id": "6bc0e273-377a-4320-bc9a-06c3fd9e0798",
+    "relevant": false,
+    "themes": [],
+    "segment": "First-time user",
+    "categories": [],
+    "barrier": "Delivery failure",
+    "sentiment": "negative",
+    "reason": "Review focuses on delivery partner behavior and missing items rather than product discovery or category trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.526Z"
+  },
+  "e7644f79-ebd7-4641-9fd6-4b4292f72713": {
+    "review_id": "e7644f79-ebd7-4641-9fd6-4b4292f72713",
+    "relevant": false,
+    "themes": [],
+    "segment": "Value shopper",
+    "categories": [],
+    "barrier": "Unexpected delivery charges",
+    "sentiment": "negative",
+    "reason": "Review complains about fulfillment split charges rather than product category trust or discovery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.527Z"
+  },
+  "f66d04f2-35d4-4a7d-8994-faebf7d87d39": {
+    "review_id": "f66d04f2-35d4-4a7d-8994-faebf7d87d39",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Availability or substitution"
+    ],
+    "segment": "Value shopper",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "User praises the wide product availability and reasonable pricing compared to competitor apps.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.527Z"
+  },
+  "819d7de2-72ff-477d-8aa8-b0bff4de3973": {
+    "review_id": "819d7de2-72ff-477d-8aa8-b0bff4de3973",
+    "relevant": false,
+    "themes": [],
+    "segment": "Urgent shopper",
+    "categories": [],
+    "barrier": "Delivery cancellation",
+    "sentiment": "negative",
+    "reason": "Review pertains to delivery partner cancellation issues rather than product exploration or category trust.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.527Z"
+  },
+  "023d50d1-c09b-478c-8ad2-185aa8487595": {
+    "review_id": "023d50d1-c09b-478c-8ad2-185aa8487595",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration"
+    ],
+    "segment": "Personal care shopper",
+    "categories": [
+      "Personal Care"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "User mentions using the service to quickly fulfill personal care category needs.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.527Z"
+  },
+  "acc6be5b-53ce-4450-99a6-118e380e8bf3": {
+    "review_id": "acc6be5b-53ce-4450-99a6-118e380e8bf3",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Grocery shopper",
+    "categories": [
+      "Grocery"
+    ],
+    "barrier": "Poor product quality",
+    "sentiment": "negative",
+    "reason": "User expresses dissatisfaction with the quality of grocery items received.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.527Z"
+  },
+  "67ea1c9e-e988-4f9a-be2a-932b5b7d5e4d": {
+    "review_id": "67ea1c9e-e988-4f9a-be2a-932b5b7d5e4d",
+    "relevant": false,
+    "themes": [],
+    "segment": "Ice cream buyer",
+    "categories": [
+      "Ice Creams & Frozen Desserts"
+    ],
+    "barrier": "Missing item",
+    "sentiment": "negative",
+    "reason": "Review simply notes a single missing item without insight into product discovery or category trust.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.527Z"
+  },
+  "bd039bb9-ef9c-4505-a691-e5624ad96cc5": {
+    "review_id": "bd039bb9-ef9c-4505-a691-e5624ad96cc5",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "First-time user",
+    "categories": [],
+    "barrier": "Wrong product delivered",
+    "sentiment": "negative",
+    "reason": "First-time trial confidence was damaged by receiving a wrong product and an unhelpful refund window.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.527Z"
+  },
+  "45f17b25-8731-4029-8590-5a0659f586a8": {
+    "review_id": "45f17b25-8731-4029-8590-5a0659f586a8",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase",
+      "Trial confidence"
+    ],
+    "segment": "Repeat shopper",
+    "categories": [
+      "Fresh Produce",
+      "Grocery"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "User trusts buying fresh items repeatedly because products consistently arrive fresh and unexpired.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.527Z"
+  },
+  "6cf75230-0fc7-4f9c-bbc0-8b119fee2225": {
+    "review_id": "6cf75230-0fc7-4f9c-bbc0-8b119fee2225",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Category or product exploration"
+    ],
+    "segment": "Beverage shopper",
+    "categories": [
+      "Beverages",
+      "Imported Goods"
+    ],
+    "barrier": "Expired product",
+    "sentiment": "negative",
+    "reason": "Receiving an expired imported beverage severely harms user trust when trying specialty product items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:21.527Z"
+  },
+  "f8f203ee-f8df-4f2b-ad8f-5a670475e8f9": {
+    "review_id": "f8f203ee-f8df-4f2b-ad8f-5a670475e8f9",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Electronics buyer",
+    "categories": [
+      "Electronics"
+    ],
+    "barrier": "Unclear return policy",
+    "sentiment": "negative",
+    "reason": "The user experienced post-purchase return friction on an electronics item due to uncommunicated non-returnable policies.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.457Z"
+  },
+  "6957534d-fec9-417a-98f5-f0b0353ef851": {
+    "review_id": "6957534d-fec9-417a-98f5-f0b0353ef851",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "Daily grocery shopper",
+    "categories": [
+      "Daily essentials"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "The user highlights using the app regularly for daily purchases.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.458Z"
+  },
+  "f8e7ee79-3e62-487b-a804-64b03352da41": {
+    "review_id": "f8e7ee79-3e62-487b-a804-64b03352da41",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Print service user",
+    "categories": [
+      "Print services"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "The user tried and praised the printout service category for quality and affordability.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.458Z"
+  },
+  "0ea6ce83-ab03-4f4e-adab-2548496553a4": {
+    "review_id": "0ea6ce83-ab03-4f4e-adab-2548496553a4",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration"
+    ],
+    "segment": "General shopper",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": "High pricing",
+    "sentiment": "positive",
+    "reason": "The user appreciates the wide range of product options while noting pricing concerns.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.458Z"
+  },
+  "a6f859f5-cbf5-470b-9285-10b37cf21a8a": {
+    "review_id": "a6f859f5-cbf5-470b-9285-10b37cf21a8a",
+    "relevant": false,
+    "themes": [],
+    "segment": "Online shopper",
+    "categories": [],
+    "barrier": "Lack of cash on delivery",
+    "sentiment": "negative",
+    "reason": "The feedback is focused on generic payment method options rather than product discovery or exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.458Z"
+  },
+  "742849ca-0a75-4d47-9bae-546f0b25ce02": {
+    "review_id": "742849ca-0a75-4d47-9bae-546f0b25ce02",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price-sensitive buyer",
+    "categories": [],
+    "barrier": "High pricing",
+    "sentiment": "neutral",
+    "reason": "The review provides generic feedback about app pricing without referencing specific categories or product selection.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.458Z"
+  },
+  "5d5f46e5-adf4-49e4-ae3b-f0eb31985316": {
+    "review_id": "5d5f46e5-adf4-49e4-ae3b-f0eb31985316",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Daily shopper",
+    "categories": [
+      "Daily essentials"
+    ],
+    "barrier": "Item stockouts",
+    "sentiment": "positive",
+    "reason": "The user notes stock availability issues for certain daily items while appreciating the platform.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.458Z"
+  },
+  "dacd6493-794e-45d8-a659-4319b10c020d": {
+    "review_id": "dacd6493-794e-45d8-a659-4319b10c020d",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price-sensitive buyer",
+    "categories": [],
+    "barrier": "High pricing",
+    "sentiment": "negative",
+    "reason": "This is a generic price complaint without specific details on products or categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.458Z"
+  },
+  "dd13709a-64a2-432a-aace-c1c0bdb27803": {
+    "review_id": "dd13709a-64a2-432a-aace-c1c0bdb27803",
+    "relevant": false,
+    "themes": [],
+    "segment": "Unserviceable area user",
+    "categories": [],
+    "barrier": "Location unserviceable",
+    "sentiment": "negative",
+    "reason": "The review concerns geographic service availability rather than product discovery or adoption.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.458Z"
+  },
+  "d8cd5ab6-075b-4907-b996-1c2bf686684a": {
+    "review_id": "d8cd5ab6-075b-4907-b996-1c2bf686684a",
+    "relevant": false,
+    "themes": [],
+    "segment": "Grocery buyer",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": "Delivery delay",
+    "sentiment": "negative",
+    "reason": "The feedback focuses on generic delivery delay for groceries rather than category exploration or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:37.458Z"
+  },
+  "4883b9d3-0603-49bb-8b6c-694080728164": {
+    "review_id": "4883b9d3-0603-49bb-8b6c-694080728164",
+    "relevant": false,
+    "themes": [],
+    "segment": "General shopper",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Generic feedback on delivery speed and pricing without category-specific insights.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "1bcece6f-26c7-43aa-9412-483c883c15f5": {
+    "review_id": "1bcece6f-26c7-43aa-9412-483c883c15f5",
+    "relevant": false,
+    "themes": [],
+    "segment": "Dissatisfied shopper",
+    "categories": [],
+    "barrier": "Delivery execution issues",
+    "sentiment": "negative",
+    "reason": "Focuses on delivery driver logistics and missing items rather than product discovery or category trust.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "1d724a25-e5be-4dfc-b855-addb83423c69": {
+    "review_id": "1d724a25-e5be-4dfc-b855-addb83423c69",
+    "relevant": false,
+    "themes": [],
+    "segment": "General shopper",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Expresses general praise for app usability and delivery without specific category exploration details.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "a003c8f1-c2d1-4790-a3e2-f100cbedad14": {
+    "review_id": "a003c8f1-c2d1-4790-a3e2-f100cbedad14",
+    "relevant": false,
+    "themes": [],
+    "segment": "Grocery shopper",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Short generic praise for the app without actionable insights into category discovery or buying behavior.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "1f346bff-98d8-45c7-926b-64ee98d4c362": {
+    "review_id": "1f346bff-98d8-45c7-926b-64ee98d4c362",
+    "relevant": false,
+    "themes": [],
+    "segment": "General shopper",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Generic praise for items and app functionality without detailed product feedback.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "de9cb9dc-e878-4684-93b7-a7a2a1577aca": {
+    "review_id": "de9cb9dc-e878-4684-93b7-a7a2a1577aca",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution",
+      "Trial confidence",
+      "Category or product exploration"
+    ],
+    "segment": "Value-conscious fruit buyer",
+    "categories": [
+      "Fruits & Vegetables"
+    ],
+    "barrier": "High minimum purchase weight and missing brand choices",
+    "sentiment": "neutral",
+    "reason": "Highlights specific barriers regarding fruit pricing, minimum purchase quantities, and missing brand availability.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "98035099-11a6-40b3-b771-2595e853c1ff": {
+    "review_id": "98035099-11a6-40b3-b771-2595e853c1ff",
+    "relevant": false,
+    "themes": [],
+    "segment": "Urgent shopper",
+    "categories": [],
+    "barrier": "Delayed delivery",
+    "sentiment": "negative",
+    "reason": "Focuses purely on delivery delay and order cancellation issues.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "206cfb38-cfbb-4bc3-b726-cf72bae4c6eb": {
+    "review_id": "206cfb38-cfbb-4bc3-b726-cf72bae4c6eb",
+    "relevant": false,
+    "themes": [],
+    "segment": "Hygiene-conscious shopper",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": "Delivery personnel hygiene",
+    "sentiment": "negative",
+    "reason": "Concerns delivery personnel presentation and hygiene rather than product selection or category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "5849377d-3598-49a6-a26e-b79f38e59dfb": {
+    "review_id": "5849377d-3598-49a6-a26e-b79f38e59dfb",
+    "relevant": false,
+    "themes": [],
+    "segment": "General shopper",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Generic compliment on reasonable prices and fast delivery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "437ab55e-1ca9-4963-91ce-ce3797315ae5": {
+    "review_id": "437ab55e-1ca9-4963-91ce-ce3797315ae5",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Fresh produce buyer",
+    "categories": [
+      "Fruits & Vegetables"
+    ],
+    "barrier": "Inconsistent product quality",
+    "sentiment": "neutral",
+    "reason": "Directly requests better quality for specific fruits, impacting confidence in repeat purchases.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:50:50.361Z"
+  },
+  "5c2018f4-190f-4f17-a330-8f52d4ea9c22": {
+    "review_id": "5c2018f4-190f-4f17-a330-8f52d4ea9c22",
+    "relevant": false,
+    "themes": [],
+    "segment": "Promotions & Pricing",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": "Lack of discounts",
+    "sentiment": "negative",
+    "reason": "The review requests generic gift cards and discounts for grocery purchases without addressing product discovery or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "643db98e-775d-4e4d-86bf-576967288188": {
+    "review_id": "643db98e-775d-4e4d-86bf-576967288188",
+    "relevant": false,
+    "themes": [],
+    "segment": "Order Fulfillment",
+    "categories": [],
+    "barrier": "Missing items",
+    "sentiment": "negative",
+    "reason": "Mentions missing items without providing insights into product discovery, trial, or category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "f3bec9bc-0aad-4b81-a94c-c3960dd1002d": {
+    "review_id": "f3bec9bc-0aad-4b81-a94c-c3960dd1002d",
+    "relevant": false,
+    "themes": [],
+    "segment": "Packaging Quality",
+    "categories": [],
+    "barrier": "Poor packaging",
+    "sentiment": "negative",
+    "reason": "Focuses strictly on poor packaging quality without linking it to category discovery or trial confidence.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "b4ea93f2-6907-4977-9f72-838511671f8b": {
+    "review_id": "b4ea93f2-6907-4977-9f72-838511671f8b",
+    "relevant": false,
+    "themes": [],
+    "segment": "Pricing",
+    "categories": [],
+    "barrier": "High price",
+    "sentiment": "neutral",
+    "reason": "Provides general feedback on high pricing without reference to specific product categories or trial behavior.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "1cfb75a4-206f-483f-904b-6efb99adfca2": {
+    "review_id": "1cfb75a4-206f-483f-904b-6efb99adfca2",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery Reliability",
+    "categories": [],
+    "barrier": "Unreliable night delivery",
+    "sentiment": "negative",
+    "reason": "Pertains to night-time delivery logistics and partner assignment rather than product exploration or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "ad67cbdb-21cf-40fa-97b2-0e41495092db": {
+    "review_id": "ad67cbdb-21cf-40fa-97b2-0e41495092db",
+    "relevant": false,
+    "themes": [],
+    "segment": "Pricing",
+    "categories": [],
+    "barrier": "Price markup",
+    "sentiment": "neutral",
+    "reason": "Mentions a minor price markup without linking to category exploration or product trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "944f9aa7-b05e-43a1-86a1-8080746b996f": {
+    "review_id": "944f9aa7-b05e-43a1-86a1-8080746b996f",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery Fees & Surcharges",
+    "categories": [],
+    "barrier": "Unexpected surcharges",
+    "sentiment": "neutral",
+    "reason": "Discusses delivery surcharges and driver behavior, which does not relate to product or category discovery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "bf90ac2a-6594-485d-8c4f-7e2e7c283024": {
+    "review_id": "bf90ac2a-6594-485d-8c4f-7e2e7c283024",
+    "relevant": false,
+    "themes": [],
+    "segment": "Pricing & Service",
+    "categories": [],
+    "barrier": "High price",
+    "sentiment": "positive",
+    "reason": "Offers generic praise for delivery service quality despite higher prices, unrelated to product exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "bb6dc8d6-a437-40b5-b914-9dd5839884c7": {
+    "review_id": "bb6dc8d6-a437-40b5-b914-9dd5839884c7",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Product Quality",
+    "categories": [
+      "Fresh Produce"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Praise for item freshness builds consumer trust and encourages repeat purchases in the fresh produce category.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "37292934-94ae-45ef-a80c-ca24f453e07e": {
+    "review_id": "37292934-94ae-45ef-a80c-ca24f453e07e",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Category Trust & Fulfillment",
+    "categories": [
+      "Beauty & Cosmetics"
+    ],
+    "barrier": "Empty box delivered",
+    "sentiment": "negative",
+    "reason": "Receiving an empty box when ordering cosmetics severe damages customer trust when trying non-grocery categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:04.732Z"
+  },
+  "f6b0238e-a13c-40ef-ac9c-22873db3bbbe": {
+    "review_id": "f6b0238e-a13c-40ef-ac9c-22873db3bbbe",
+    "relevant": false,
+    "themes": [],
+    "segment": "Customer service issue",
+    "categories": [],
+    "barrier": "Poor customer service",
+    "sentiment": "negative",
+    "reason": "Focuses on general customer support and damaged product handling without mentioning product discovery or category trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "9eeafbfb-c035-4843-9f98-7fdfe6f834f7": {
+    "review_id": "9eeafbfb-c035-4843-9f98-7fdfe6f834f7",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Multi-category shopper",
+    "categories": [
+      "Fresh Produce",
+      "Electronics"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Mentions using the app for diverse needs across multiple categories from vegetables to electronics.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "939e192f-addd-435b-95a4-3b970965e924": {
+    "review_id": "939e192f-addd-435b-95a4-3b970965e924",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery speed praise",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Praises general delivery speed and affordable pricing without discussing category or product selection.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "a7944a53-7824-4d57-a708-fa085d085319": {
+    "review_id": "a7944a53-7824-4d57-a708-fa085d085319",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality issue",
+    "categories": [
+      "Dairy & Chilled"
+    ],
+    "barrier": "Product quality issue",
+    "sentiment": "negative",
+    "reason": "Bad product quality on a specific item damages trust and confidence in repurchasing.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "b1ee5a59-933a-49cc-8262-3a1d4a8ecf68": {
+    "review_id": "b1ee5a59-933a-49cc-8262-3a1d4a8ecf68",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Unserviceable area",
+    "categories": [],
+    "barrier": "Location serviceability",
+    "sentiment": "negative",
+    "reason": "Intermittent service availability prevents reliable customer access and purchasing.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "573b30f0-87ee-4ea0-a238-84e0f4acd9a1": {
+    "review_id": "573b30f0-87ee-4ea0-a238-84e0f4acd9a1",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price complaint",
+    "categories": [],
+    "barrier": "High prices",
+    "sentiment": "negative",
+    "reason": "Generic comment about high prices without referencing specific products or categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "72fe4305-1675-4ce0-8fe5-48e4771dfb0f": {
+    "review_id": "72fe4305-1675-4ce0-8fe5-48e4771dfb0f",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Stock availability",
+    "categories": [],
+    "barrier": "Item out of stock",
+    "sentiment": "negative",
+    "reason": "Lack of restocking prevents repeat purchases and causes product availability friction.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "dcc02d27-d352-49a8-accf-87de7d8cb20f": {
+    "review_id": "dcc02d27-d352-49a8-accf-87de7d8cb20f",
+    "relevant": false,
+    "themes": [],
+    "segment": "Refund & delivery complaint",
+    "categories": [],
+    "barrier": "Damaged goods & delayed refunds",
+    "sentiment": "negative",
+    "reason": "Complaint centers on delivery issues, damaged items, and refund processing delays.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "e92b00d7-9cf5-4ba8-9589-f64196806bc5": {
+    "review_id": "e92b00d7-9cf5-4ba8-9589-f64196806bc5",
+    "relevant": false,
+    "themes": [],
+    "segment": "Generic praise",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Extremely brief generic statement with no actionable details on discovery or usage.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "60ccacf4-daae-4dcb-8cec-665000a58deb": {
+    "review_id": "60ccacf4-daae-4dcb-8cec-665000a58deb",
+    "relevant": false,
+    "themes": [],
+    "segment": "Feature request",
+    "categories": [],
+    "barrier": "Missing cancellation feature",
+    "sentiment": "neutral",
+    "reason": "Requests order cancellation functionality, which is not related to product discovery or trial.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:17.919Z"
+  },
+  "67af67bd-aa23-490d-8d1b-6cf9e3a000f4": {
+    "review_id": "67af67bd-aa23-490d-8d1b-6cf9e3a000f4",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Product availability",
+    "categories": [],
+    "barrier": "Product unavailability",
+    "sentiment": "negative",
+    "reason": "The user highlights that requested items are frequently missing from inventory.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.877Z"
+  },
+  "57d7df32-861c-4581-a779-042d80b75f59": {
+    "review_id": "57d7df32-861c-4581-a779-042d80b75f59",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution",
+      "Category or product exploration"
+    ],
+    "segment": "Product requests",
+    "categories": [],
+    "barrier": "Limited product range",
+    "sentiment": "positive",
+    "reason": "The user requests an on-demand feature to allow customers to request specific unavailable products.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.878Z"
+  },
+  "dc4c1dd8-4305-44d5-9db8-cdd6bca3f55e": {
+    "review_id": "dc4c1dd8-4305-44d5-9db8-cdd6bca3f55e",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Pricing and quality",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Good product quality and lower prices build consumer trust and encourage repeat orders.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.878Z"
+  },
+  "11acfb2e-0808-485d-ba68-e6c9260a26dc": {
+    "review_id": "11acfb2e-0808-485d-ba68-e6c9260a26dc",
+    "relevant": false,
+    "themes": [],
+    "segment": "Fulfillment & support",
+    "categories": [],
+    "barrier": "Missing items",
+    "sentiment": "negative",
+    "reason": "The review focuses on missing items and customer service refund disputes without category context.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.878Z"
+  },
+  "c63904eb-6aec-4d24-a86f-9048fb83da1c": {
+    "review_id": "c63904eb-6aec-4d24-a86f-9048fb83da1c",
+    "relevant": false,
+    "themes": [],
+    "segment": "Pricing",
+    "categories": [],
+    "barrier": "High prices",
+    "sentiment": "negative",
+    "reason": "This is a brief generic comment about high prices without referencing specific products or categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.878Z"
+  },
+  "448d7a05-9d7d-4264-8119-8dedbc9852fc": {
+    "review_id": "448d7a05-9d7d-4264-8119-8dedbc9852fc",
+    "relevant": false,
+    "themes": [],
+    "segment": "Pricing comparison",
+    "categories": [],
+    "barrier": "High prices",
+    "sentiment": "negative",
+    "reason": "The feedback broadly complains about market price differences without mentioning specific product trials or categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.878Z"
+  },
+  "5333281d-ff2b-4c07-8f0e-10e58dd297a1": {
+    "review_id": "5333281d-ff2b-4c07-8f0e-10e58dd297a1",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution",
+      "Category or product exploration"
+    ],
+    "segment": "Specific brand discovery",
+    "categories": [
+      "Pantry",
+      "Snacks & Packaged Food"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "The user successfully found and purchased a specific brand of peanut butter that local offline stores lacked.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.878Z"
+  },
+  "5f0bb616-dad9-4ef5-92b4-49873612c959": {
+    "review_id": "5f0bb616-dad9-4ef5-92b4-49873612c959",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Product condition",
+    "categories": [
+      "Packaged Food"
+    ],
+    "barrier": "Damaged or dirty products",
+    "sentiment": "negative",
+    "reason": "Receiving damaged cans and dirty packets damages trust and negatively impacts repeat purchases.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.878Z"
+  },
+  "685ebd6f-f8c6-407c-992d-49c5da8b94c8": {
+    "review_id": "685ebd6f-f8c6-407c-992d-49c5da8b94c8",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Category or product exploration"
+    ],
+    "segment": "Electronics trial trust",
+    "categories": [
+      "Electronics"
+    ],
+    "barrier": "Lack of return or exchange policy for faulty items",
+    "sentiment": "negative",
+    "reason": "The reviewer advises against trying the electronics category on Blinkit after receiving used earbuds and facing return rejection.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.878Z"
+  },
+  "d94ec878-286b-45c7-8c67-65b49a8b2332": {
+    "review_id": "d94ec878-286b-45c7-8c67-65b49a8b2332",
+    "relevant": false,
+    "themes": [],
+    "segment": "Order cancellation",
+    "categories": [],
+    "barrier": "Unexplained cancellations",
+    "sentiment": "negative",
+    "reason": "The issue relates strictly to generic order cancellation and non-refund complaints.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:35.878Z"
+  },
+  "b88afdbc-2f5b-4af7-acd9-324911a56246": {
+    "review_id": "b88afdbc-2f5b-4af7-acd9-324911a56246",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Apparel shopper",
+    "categories": [
+      "Apparel & Footwear"
+    ],
+    "barrier": "Received damaged or used product",
+    "sentiment": "negative",
+    "reason": "Customer tried purchasing non-grocery items (boxers) but received an unsealed, seemingly used item with poor support resolution.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "e9753ca1-c7eb-4c5d-b6a7-3fc151d9ab73": {
+    "review_id": "e9753ca1-c7eb-4c5d-b6a7-3fc151d9ab73",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery issue",
+    "categories": [],
+    "barrier": "Delivery cancellation and refund delay",
+    "sentiment": "negative",
+    "reason": "Review focuses entirely on rider navigation, order cancellation, and refund processing delays.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "cf97233a-3822-46af-a748-b82dc2851bb4": {
+    "review_id": "cf97233a-3822-46af-a748-b82dc2851bb4",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "Regular customer",
+    "categories": [
+      "Ice Cream & Frozen Desserts"
+    ],
+    "barrier": "Damaged or melted items",
+    "sentiment": "negative",
+    "reason": "A regular customer considers switching to a competitor due to receiving missing and melted items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "f9fa9089-ff12-4e81-8cc9-27b504a7797d": {
+    "review_id": "f9fa9089-ff12-4e81-8cc9-27b504a7797d",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery issue",
+    "categories": [],
+    "barrier": "Damaged packaging",
+    "sentiment": "positive",
+    "reason": "Focuses on delivery handling and generic customer service resolution without linking to product exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "66187de9-b1ec-4500-96ed-17f53158b36b": {
+    "review_id": "66187de9-b1ec-4500-96ed-17f53158b36b",
+    "relevant": false,
+    "themes": [],
+    "segment": "Grocery buyer",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Generic praise for the app without specific insights into product exploration or discovery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "021641a0-8d5b-4681-bed4-76b4ab98570d": {
+    "review_id": "021641a0-8d5b-4681-bed4-76b4ab98570d",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution",
+      "Discovery or navigation"
+    ],
+    "segment": "General shopper",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "User praises the wide availability of products and seamless ordering experience.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "f9ae9085-7f05-4f93-ae5a-847f298c7e97": {
+    "review_id": "f9ae9085-7f05-4f93-ae5a-847f298c7e97",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Availability or substitution"
+    ],
+    "segment": "Beauty shopper",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "barrier": "Limited product variety and high prices",
+    "sentiment": "negative",
+    "reason": "User notes poor product variety and high pricing when exploring the perfume category.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "fc09ee60-9e2a-40c6-9dd4-1a90aff65ad6": {
+    "review_id": "fc09ee60-9e2a-40c6-9dd4-1a90aff65ad6",
+    "relevant": false,
+    "themes": [],
+    "segment": "Order cancellation",
+    "categories": [],
+    "barrier": "Automatic order cancellation",
+    "sentiment": "negative",
+    "reason": "Describes a delivery issue where the order was automatically cancelled at the doorstep.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "0f6ba4bd-b800-4113-8967-734962b880e0": {
+    "review_id": "0f6ba4bd-b800-4113-8967-734962b880e0",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration"
+    ],
+    "segment": "Home & Grocery shopper",
+    "categories": [
+      "Groceries",
+      "Home & Kitchen"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "User highlights buying across multiple categories including groceries and home products.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "6bae1a4e-03ac-4c94-a8d8-f02b3adf196c": {
+    "review_id": "6bae1a4e-03ac-4c94-a8d8-f02b3adf196c",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Availability or substitution"
+    ],
+    "segment": "Beverage shopper",
+    "categories": [
+      "Tea & Beverages"
+    ],
+    "barrier": "Incomplete order and out of stock replacement",
+    "sentiment": "negative",
+    "reason": "User received an unsealed item with missing contents and failed to get a replacement due to stock unavailability.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:51:56.173Z"
+  },
+  "531d1d90-f4c7-48b3-90a9-77e2648813d4": {
+    "review_id": "531d1d90-f4c7-48b3-90a9-77e2648813d4",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery & Support",
+    "categories": [],
+    "barrier": "Unresponsive customer support",
+    "sentiment": "negative",
+    "reason": "Focuses on delivery execution and missing response from customer service rather than product discovery or adoption.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "a5da55b1-b2c1-467d-a75b-d1599049bd54": {
+    "review_id": "a5da55b1-b2c1-467d-a75b-d1599049bd54",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "General Shopper",
+    "categories": [
+      "General"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Highlights fast delivery and fair prices encouraging regular purchasing.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "31f388b4-660e-4565-a24d-35a48f768399": {
+    "review_id": "31f388b4-660e-4565-a24d-35a48f768399",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality Control",
+    "categories": [
+      "General"
+    ],
+    "barrier": "Damaged or contaminated products",
+    "sentiment": "negative",
+    "reason": "Expresses lack of trust in ordering products due to receiving damaged and contaminated items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "121d2d6e-79c3-40d4-891d-ee626476525a": {
+    "review_id": "121d2d6e-79c3-40d4-891d-ee626476525a",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Electronics Shopper",
+    "categories": [
+      "Electronics"
+    ],
+    "barrier": "Difficult return process for defective non-grocery items",
+    "sentiment": "negative",
+    "reason": "Shows how poor return support for damaged electronics damages trust in exploring non-grocery categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "86e7ef2c-d762-4631-ad05-402919cbb7e9": {
+    "review_id": "86e7ef2c-d762-4631-ad05-402919cbb7e9",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery Experience",
+    "categories": [],
+    "barrier": "Premature review prompt",
+    "sentiment": "negative",
+    "reason": "Complains about being asked for a review before the delivery has arrived.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "6ec3ab9c-4601-43c8-a0ba-1964e2863dbb": {
+    "review_id": "6ec3ab9c-4601-43c8-a0ba-1964e2863dbb",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality Conscious",
+    "categories": [
+      "General"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Shares a positive assessment of overall product quality upon receiving items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "6877fe93-4691-42c2-a235-9784492547a4": {
+    "review_id": "6877fe93-4691-42c2-a235-9784492547a4",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Everyday Shopper",
+    "categories": [
+      "General"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Appreciates the wide variety of products available for everyday shopping.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "5a57f83b-40a4-4e3d-9e37-dd8263a4fccd": {
+    "review_id": "5a57f83b-40a4-4e3d-9e37-dd8263a4fccd",
+    "relevant": false,
+    "themes": [],
+    "segment": "Customer Support",
+    "categories": [],
+    "barrier": "Missing items and unhelpful support",
+    "sentiment": "negative",
+    "reason": "Pertains strictly to customer service unresponsiveness regarding missing items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "7df20fe8-8011-4224-a5de-98e33aa4e941": {
+    "review_id": "7df20fe8-8011-4224-a5de-98e33aa4e941",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "General Shopper",
+    "categories": [
+      "General"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Expresses satisfaction with product quality alongside delivery timeliness.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "56be8d62-cf05-4011-8d27-817e30690e7b": {
+    "review_id": "56be8d62-cf05-4011-8d27-817e30690e7b",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Grocery Shopper",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": "Lack of delivery verification leading to lost orders",
+    "sentiment": "negative",
+    "reason": "Highlights trust barriers in purchasing groceries prepaid due to unreliable delivery verification.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:12.867Z"
+  },
+  "3f6a95a3-b676-492c-8bf0-3f8459a38256": {
+    "review_id": "3f6a95a3-b676-492c-8bf0-3f8459a38256",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Repeat frozen dessert buyer",
+    "categories": [
+      "Ice Cream & Frozen Desserts"
+    ],
+    "barrier": "Melted/damaged goods packaging",
+    "sentiment": "negative",
+    "reason": "Repeatedly receiving melted ice cream damages customer trust and willingness to purchase frozen goods on the app.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "9f687e68-a848-4925-9dd4-6df7eacc2c77": {
+    "review_id": "9f687e68-a848-4925-9dd4-6df7eacc2c77",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Freshness-conscious shopper",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": "Poor product condition",
+    "sentiment": "negative",
+    "reason": "Products that do not appear fresh erode customer confidence when ordering goods.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "9af6f87f-2dfb-4eb1-bb75-4af1fbfc4b5d": {
+    "review_id": "9af6f87f-2dfb-4eb1-bb75-4af1fbfc4b5d",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration"
+    ],
+    "segment": "Multi-category buyer",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "The customer highlights using the app for generic shopping as well as grocery purchases.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "9e4a147c-3dbf-4526-b0e8-c7bbdc815ef0": {
+    "review_id": "9e4a147c-3dbf-4526-b0e8-c7bbdc815ef0",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Location-restricted shopper",
+    "categories": [],
+    "barrier": "Unserviceable location",
+    "sentiment": "negative",
+    "reason": "Service unavailability at the user's location acts as a complete barrier to trying or purchasing products.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "118e4c03-cb88-4fb5-a852-fcf685d19912": {
+    "review_id": "118e4c03-cb88-4fb5-a852-fcf685d19912",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Price-sensitive shopper",
+    "categories": [],
+    "barrier": "High pricing",
+    "sentiment": "negative",
+    "reason": "High perceived pricing deters price-conscious customers from purchasing categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "8c5164df-587b-4b9c-a0dc-368aa1ed4a75": {
+    "review_id": "8c5164df-587b-4b9c-a0dc-368aa1ed4a75",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "Daily habit user",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "The app has established itself as a regular habit for the customer's daily shopping needs.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "a920f94d-9129-4325-9172-a91f655f4762": {
+    "review_id": "a920f94d-9129-4325-9172-a91f655f4762",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Value-conscious shopper",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Reasonable pricing builds trust and supports repeated purchases.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "31c49ba8-4894-408b-ae8a-5354b7658ae1": {
+    "review_id": "31c49ba8-4894-408b-ae8a-5354b7658ae1",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Quality-focused shopper",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Receiving good quality products builds confidence to keep purchasing on the platform.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "c37febb6-b58b-45ca-bb91-334087792f1b": {
+    "review_id": "c37febb6-b58b-45ca-bb91-334087792f1b",
+    "relevant": false,
+    "themes": [],
+    "segment": "Service-aggrieved shopper",
+    "categories": [],
+    "barrier": "Missing items and refund resolution issues",
+    "sentiment": "negative",
+    "reason": "The review strictly addresses customer support refund calculations and missing items rather than product category exploration or adoption.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "4fddd637-e271-4c75-81d6-75b2ad13ad1b": {
+    "review_id": "4fddd637-e271-4c75-81d6-75b2ad13ad1b",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase",
+      "Discovery or navigation",
+      "Availability or substitution"
+    ],
+    "segment": "Heavy grocery shopper",
+    "categories": [
+      "Groceries"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "The user repeatedly buys almost all groceries on the app due to app usability and high product availability.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:30.149Z"
+  },
+  "f14c6e43-9b40-484e-a0b2-5d4dfdd435e6": {
+    "review_id": "f14c6e43-9b40-484e-a0b2-5d4dfdd435e6",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price Sensitive Customer",
+    "categories": [],
+    "barrier": "High pricing",
+    "sentiment": "negative",
+    "reason": "Generic pricing feedback without specific product or category context.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "d9bedfdd-aa40-479a-bb84-9697b3665f6b": {
+    "review_id": "d9bedfdd-aa40-479a-bb84-9697b3665f6b",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "Convenience Seeker",
+    "categories": [],
+    "barrier": "Payment option restrictions",
+    "sentiment": "positive",
+    "reason": "Highlights habitual reliance on the app during urgent needs despite payment option friction.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "52703956-42d2-499a-8e5d-a1a2302e5c11": {
+    "review_id": "52703956-42d2-499a-8e5d-a1a2302e5c11",
+    "relevant": false,
+    "themes": [],
+    "segment": "Satisfied Customer",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Generic praise without specific category or exploration context.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "653135a7-cff3-4136-8763-828a951095e9": {
+    "review_id": "653135a7-cff3-4136-8763-828a951095e9",
+    "relevant": true,
+    "themes": [
+      "Trial confidence",
+      "Habit or repeat purchase"
+    ],
+    "segment": "Loyal Grocery Buyer",
+    "categories": [
+      "Grocery"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Describes initial trial converting into a habitual preference for grocery orders.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "8627c5ac-2403-4a33-a96c-6b85437b1d30": {
+    "review_id": "8627c5ac-2403-4a33-a96c-6b85437b1d30",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price Skeptic",
+    "categories": [],
+    "barrier": "Price transparency",
+    "sentiment": "negative",
+    "reason": "Generic inquiry about pricing accuracy without specific category context.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "82393adb-900a-4aaf-9996-31eb20b3e531": {
+    "review_id": "82393adb-900a-4aaf-9996-31eb20b3e531",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Churned Customer",
+    "categories": [],
+    "barrier": "Expired products and poor resolution",
+    "sentiment": "negative",
+    "reason": "Receiving expired products destroys confidence and prevents future purchases.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "ca960f60-4ec3-4426-af3a-3cca5976a00f": {
+    "review_id": "ca960f60-4ec3-4426-af3a-3cca5976a00f",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase",
+      "Availability or substitution"
+    ],
+    "segment": "Repeat Shopper",
+    "categories": [],
+    "barrier": "Persistent out of stock items",
+    "sentiment": "negative",
+    "reason": "Repeated stockouts disrupt regular repurchase habits for key items.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "46c99b53-40a1-4814-9baa-936f2ac90cc2": {
+    "review_id": "46c99b53-40a1-4814-9baa-936f2ac90cc2",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Trial confidence"
+    ],
+    "segment": "Fresh Produce Shopper",
+    "categories": [
+      "Vegetables & Fruits"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Perceived freshness in the vegetable category builds trust over competing platforms.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "fb352ea3-ed20-4f9c-bf95-c837f46d046c": {
+    "review_id": "fb352ea3-ed20-4f9c-bf95-c837f46d046c",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration",
+      "Availability or substitution"
+    ],
+    "segment": "Category Explorer",
+    "categories": [
+      "Books"
+    ],
+    "barrier": "Limited category selection by location",
+    "sentiment": "neutral",
+    "reason": "User is exploring the non-grocery books category but faces regional availability limitations.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "a6e9c688-7bdb-4136-b3ba-765f356f68c1": {
+    "review_id": "a6e9c688-7bdb-4136-b3ba-765f356f68c1",
+    "relevant": false,
+    "themes": [],
+    "segment": "Price Sensitive Customer",
+    "categories": [],
+    "barrier": "Payment system flexibility",
+    "sentiment": "negative",
+    "reason": "Feedback focuses on pricing and wallet checkout mechanics rather than product exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:52:48.195Z"
+  },
+  "5ea70384-f471-4d51-9d94-a83ada72cb9a": {
+    "review_id": "5ea70384-f471-4d51-9d94-a83ada72cb9a",
+    "relevant": false,
+    "themes": [],
+    "segment": "Customer Support & Returns",
+    "categories": [],
+    "barrier": "Damaged products & poor customer support",
+    "sentiment": "negative",
+    "reason": "Focuses on general customer support and damaged product return issues without mentioning category exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
+  },
+  "37d321d4-d4d7-401e-aa31-442174ad4f19": {
+    "review_id": "37d321d4-d4d7-401e-aa31-442174ad4f19",
+    "relevant": true,
+    "themes": [
+      "Category or product exploration"
+    ],
+    "segment": "Fresh & Produce",
+    "categories": [
+      "Flowers",
+      "Vegetables"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Highlights purchasing fresh flowers and vegetables, relevant to product category satisfaction and quality.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
+  },
+  "eacbfd6c-8304-4471-a511-7934ddd0b311": {
+    "review_id": "eacbfd6c-8304-4471-a511-7934ddd0b311",
+    "relevant": true,
+    "themes": [
+      "Availability or substitution"
+    ],
+    "segment": "Location Availability",
+    "categories": [],
+    "barrier": "Service unserviceable in user's area",
+    "sentiment": "neutral",
+    "reason": "Requests service expansion to their area, which directly relates to product availability.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
+  },
+  "4aaac2d0-af4f-42e8-9081-9f4228e13333": {
+    "review_id": "4aaac2d0-af4f-42e8-9081-9f4228e13333",
+    "relevant": false,
+    "themes": [],
+    "segment": "General Quality & Delivery",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Praises general delivery speed and quality without referencing specific product categories or exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
+  },
+  "52a17a17-ace7-47b8-8695-43e66c0dbd9a": {
+    "review_id": "52a17a17-ace7-47b8-8695-43e66c0dbd9a",
+    "relevant": true,
+    "themes": [
+      "Trial confidence"
+    ],
+    "segment": "Personal Care & Beauty",
+    "categories": [
+      "Personal Care"
+    ],
+    "barrier": "Lack of return pickup for damaged items",
+    "sentiment": "negative",
+    "reason": "Describes a bad return experience for a personal care item, negatively impacting trial confidence in non-grocery categories.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
+  },
+  "309edb6c-6d43-427e-aa31-442174ad4f19": {
+    "review_id": "309edb6c-6d43-427e-aa31-442174ad4f19",
+    "relevant": false,
+    "themes": [],
+    "segment": "General Service",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Provides generic praise regarding delivery speed and pricing without details on product exploration.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
+  },
+  "c6394710-ff44-4c17-b206-8f60a743ac8a": {
+    "review_id": "c6394710-ff44-4c17-b206-8f60a743ac8a",
+    "relevant": false,
+    "themes": [],
+    "segment": "Delivery & Pricing",
+    "categories": [
+      "Grocery"
+    ],
+    "barrier": "Surge pricing and delayed deliveries",
+    "sentiment": "negative",
+    "reason": "Focuses on operational delays, surge charges, and customer support rather than product category discovery.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
+  },
+  "11326b27-e80e-4324-857f-58ed5ca9d567": {
+    "review_id": "11326b27-e80e-4324-857f-58ed5ca9d567",
+    "relevant": false,
+    "themes": [],
+    "segment": "General Satisfaction",
+    "categories": [],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Contains generic praise without mentioning product discovery, categories, or buying habits.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
+  },
+  "091fbe78-beb6-4373-ae48-b5b296cfbcfc": {
+    "review_id": "091fbe78-beb6-4373-ae48-b5b296cfbcfc",
+    "relevant": true,
+    "themes": [
+      "Discovery or navigation",
+      "Trial confidence"
+    ],
+    "segment": "Pharmacy & Healthcare",
+    "categories": [
+      "Medicines"
+    ],
+    "barrier": null,
+    "sentiment": "positive",
+    "reason": "Describes doctor consultation support, which helps users discover and confidently purchase products in the pharmacy category.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
+  },
+  "d415d488-9024-4fc6-b08c-5393a79e166f": {
+    "review_id": "d415d488-9024-4fc6-b08c-5393a79e166f",
+    "relevant": true,
+    "themes": [
+      "Habit or repeat purchase"
+    ],
+    "segment": "Dairy & Staples",
+    "categories": [
+      "Dairy",
+      "Milk"
+    ],
+    "barrier": "Extreme price markup compared to regular prices",
+    "sentiment": "negative",
+    "reason": "Highlights severe price markups on daily staple products, directly discouraging repeat purchases.",
+    "provider": "gemini",
+    "classified_at": "2026-11-29T15:53:11.420Z"
   }
 }
